@@ -1,0 +1,41 @@
+[gd_scene load_steps=5 format=3 uid="uid://dnhg7l1pudot3"]
+
+[ext_resource type="Texture2D" uid="uid://cuvehk4q56r07" path="res://assets/sprites/world/bgcolor.png" id="1_k0juu"]
+[ext_resource type="Texture2D" uid="uid://0spcyen0kphq" path="res://assets/sprites/world/Tlayer1.png" id="2_71j4m"]
+[ext_resource type="Texture2D" uid="uid://gx1inte4diix" path="res://assets/sprites/world/Tlayer2.png" id="3_qfnet"]
+[ext_resource type="Texture2D" uid="uid://dkv78pda4f03m" path="res://assets/sprites/world/Tlayer3.png" id="4_i7141"]
+
+[node name="World" type="Node2D"]
+
+[node name="ParallaxBackground" type="Parallax2D" parent="."]
+scroll_offset = Vector2(-1, -1)
+repeat_size = Vector2(240, 160)
+repeat_times = 50
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground"]
+position = Vector2(0, -98)
+texture = ExtResource("1_k0juu")
+
+[node name="ParallaxTreeFar" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.1, 1)
+repeat_size = Vector2(240, 0)
+repeat_times = 50
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxTreeFar"]
+texture = ExtResource("2_71j4m")
+
+[node name="ParallaxTreeMiddle" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.3, 1)
+repeat_size = Vector2(240, 0)
+repeat_times = 50
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxTreeMiddle"]
+texture = ExtResource("3_qfnet")
+
+[node name="ParallaxTreeFront" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.5, 1)
+repeat_size = Vector2(240, 0)
+repeat_times = 50
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxTreeFront"]
+texture = ExtResource("4_i7141")

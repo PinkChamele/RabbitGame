@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://b484ab6s1mds6"]
+
+[ext_resource type="Script" uid="uid://bext6diw14a0r" path="res://scripts/attack_component.gd" id="1_3dc41"]
+
+[node name="AttackComponent" type="Node2D"]
+script = ExtResource("1_3dc41")
+
+[node name="RayCast2D" type="RayCast2D" parent="."]
+target_position = Vector2(23, 0)
+collision_mask = 0
