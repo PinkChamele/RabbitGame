@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3 uid="uid://b84utrqg8epm2"]
+
+[ext_resource type="Script" uid="uid://4ealpou0loxj" path="res://scripts/data/attack_data.gd" id="1_17udi"]
+
+[resource]
+script = ExtResource("1_17udi")
+startup_frames = 30
+active_frames = 12
+recovery_frames = 18
+damage = 20.0
+metadata/_custom_type_script = "uid://4ealpou0loxj"

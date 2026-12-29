@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="MovementProfile" load_steps=2 format=3 uid="uid://bwuhi3ovcvq26"]
+
+[ext_resource type="Script" uid="uid://dxkw5xeth8qot" path="res://scripts/data/movement_profile.gd" id="1_4r7lw"]
+
+[resource]
+script = ExtResource("1_4r7lw")
+speed = 100.0
+acceleration = 800.0
+metadata/_custom_type_script = "uid://dxkw5xeth8qot"

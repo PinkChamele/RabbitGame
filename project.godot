@@ -38,6 +38,14 @@ attack={
 ]
 }
 
+[layer_names]
+
+2d_physics/layer_1="ground"
+2d_physics/layer_2="enemy_body"
+2d_physics/layer_3="player_body"
+2d_physics/layer_4="player_hurtbox"
+2d_physics/layer_5="enemy_hurtbox"
+
 [rendering]
 
 textures/canvas_textures/default_texture_filter=0
